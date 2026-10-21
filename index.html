@@ -6,12 +6,12 @@
   <title>Alessandro Demo | AI & Data Engineering</title>
   <meta name="description" content="Portfolio of Alessandro Demo — M.Sc. student at Politecnico di Torino specializing in AI & Data Analytics Engineering.">
   <meta property="og:title" content="Alessandro Demo | AI & Data Engineering">
-  <meta property="og:description" content="M.Sc. student at Politecnico di Torino. Projects in spatial databases, data pipelines, machine learning and more.">
+  <meta property="og:description" content="Computer Science graduate and M.Sc. student exploring data systems, analytics and software engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dimuzzo.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Alessandro Demo | AI & Data Engineering">
-  <meta name="twitter:description" content="M.Sc. student at Politecnico di Torino. Projects in spatial databases, data pipelines, machine learning and more.">
+  <meta name="twitter:description" content="Computer Science graduate and M.Sc. student exploring data systems, analytics and software engineering.">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="assets/mylogo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,11 +28,12 @@
 
   <nav class="nav">
     <div class="nav-container">
-      <img src="assets/mylogo.png" alt="AD" class="nav-logo">
+      <a class="nav-brand" href="#top" aria-label="Alessandro Demo, back to top">AD<span>.</span></a>
       <div class="nav-links">
         <a href="#about">About</a>
-        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
       </div>
@@ -40,22 +41,20 @@
   </nav>
 
   <div class="container">
-    <header>
+    <header id="top">
       <div class="header-eyebrow">
         <span class="eyebrow-line"></span>
-        <span class="eyebrow-text">Portfolio</span>
+        <span class="eyebrow-text">Studying in Turin · Building as I learn</span>
       </div>
       <h1 class="name">
         <span class="name-first">Alessandro</span>
         <span class="name-last">Demo</span>
       </h1>
-      <p class="tagline">AI & Data Analytics Engineering</p>
-      <p class="education">M.Sc. @ Politecnico di Torino <span class="dot">·</span> Expected 2027</p>
+      <p class="tagline">I like building things that make data easier to explore.</p>
+      <p class="education">M.Sc. Computer Engineering · AI &amp; Data Analytics<br>Politecnico di Torino <span class="dot">·</span> Expected 2027</p>
+      <p class="hero-context">Computer Science graduate, currently studying Advanced Machine Learning and Robot Learning at Politecnico di Torino.</p>
       <div class="header-actions">
-        <div class="status">
-          <span class="status-dot"></span>
-          Available for Opportunities
-        </div>
+        <a href="#projects" class="primary-button">Explore my work <i class="fas fa-arrow-down"></i></a>
         <a href="assets/cv_english.pdf" class="cv-button" target="_blank" rel="noopener noreferrer" download>
           <span>Download my CV</span>
           <i class="fas fa-arrow-down"></i>
@@ -66,104 +65,27 @@
     <section id="about" class="fade-in">
       <div class="section-label">
         <span>01</span>
-        <h2>About</h2>
+        <h2>A bit about me</h2>
       </div>
       <p class="about-text">
-        I'm a Computer Science graduate currently pursuing my Master's degree, specializing in AI and Data Analytics Engineering. 
-        My passion lies in building efficient data pipelines and optimizing database performance. 
-        I enjoy working on projects that blend systems programming with data science, from spatial databases to interactive web applications.
+        I studied Computer Science at the University of Turin and now I’m working towards my master’s at Politecnico di Torino. I’m building my foundations in AI through Advanced Machine Learning and Robot Learning, while getting hands-on with data and databases. My bachelor’s thesis was about comparing spatial database engines. I also built a dashboard to follow Jannik Sinner’s season, a personal project that gave me a reason to bring data, charts and web development together.
       </p>
-    </section>
-
-    <section id="education" class="fade-in">
-      <div class="section-label">
-        <span>02</span>
-        <h2>Education</h2>
-      </div>
-      <div class="education-grid">
-        <div class="edu-card fade-in">
-          <div class="edu-header">
-            <div>
-              <div class="edu-degree">M.Sc. in Computer Engineering</div>
-              <div class="edu-sub">AI &amp; Data Analytics Engineering</div>
-            </div>
-            <div class="edu-meta">
-              <span class="edu-year">2027</span>
-              <span class="edu-status">In progress</span>
-            </div>
-          </div>
-          <div class="edu-school">
-            <i class="fas fa-university"></i>
-            Politecnico di Torino
-          </div>
-          <div class="edu-courses-label">Relevant Courses</div>
-          <div class="edu-courses">
-            <span>Machine Learning &amp; Pattern Recognition</span>
-            <span>Advanced Machine Learning</span>
-            <span>Big Data Processing &amp; Analytics</span>
-            <span>Data Science &amp; Database Technology</span>
-          </div>
-        </div>
-        <div class="edu-card fade-in">
-          <div class="edu-header">
-            <div>
-              <div class="edu-degree">B.Sc. in Computer Science</div>
-              <div class="edu-sub">Computer Science</div>
-            </div>
-            <div class="edu-meta">
-              <span class="edu-year">2025</span>
-              <span class="edu-status edu-status-done">Completed</span>
-            </div>
-          </div>
-          <div class="edu-school">
-            <i class="fas fa-university"></i>
-            Università degli Studi di Torino
-          </div>
-          <div class="edu-courses-label">Relevant Courses</div>
-          <div class="edu-courses">
-            <span>Algorithms &amp; Data Structures</span>
-            <span>Database Systems</span>
-            <span>Operating Systems</span>
-            <span>Human-Computer Interaction</span>
-          </div>
-        </div>
-      </div>
     </section>
 
     <section id="projects" class="fade-in">
       <div class="section-label">
-        <span>03</span>
+        <span>02</span>
         <h2>Projects</h2>
       </div>
+      <p class="projects-intro">A few things I’ve built while studying, experimenting, and following questions that caught my attention.</p>
       
       <div class="projects-grid">
-        <div class="project fade-in">
+        <div class="project project-featured project-with-media fade-in">
           <div class="project-number">01</div>
-          <div class="project-content">
-            <h3>Spatial Benchmark</h3>
-            <div class="tech">
-              <span>DuckDB</span>
-              <span>PostGIS</span>
-              <span>GeoPandas</span>
-            </div>
-            <p>Comparative performance analysis of geospatial database engines, measuring query execution time and memory footprint on large spatial datasets.</p>
-            <div class="project-links">
-              <a href="https://github.com/dimuzzo/testing-project/wiki/Tables" target="_blank" rel="noopener noreferrer">
-                View Analysis
-              </a>
-              <a href="assets/bsc_thesis.pdf" target="_blank" rel="noopener noreferrer">
-                Read My Thesis (ITA)
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project project-featured fade-in">
-          <div class="project-number">02</div>
           <div class="project-content">
             <div class="project-header-row">
               <h3>Sinner Tracker</h3>
-              <span class="featured-badge">Active</span>
+              <span class="featured-badge">Personal project</span>
             </div>
             <div class="tech">
               <span>Python</span>
@@ -172,18 +94,41 @@
               <span>PWA</span>
               <span>RapidAPI</span>
             </div>
-            <p>High-performance fan dashboard tracking Jannik Sinner's ATP journey in real-time. Features automated daily data updates via GitHub Actions, interactive radar and doughnut charts, H2H rivalry stats, Race to Turin progress bar, and full PWA support - installable on iOS &amp; Android.</p>
+            <p class="project-story">I wanted a better way to follow Jannik Sinner’s season, so I built a dashboard for it. It brings match and ranking data together with interactive charts, head-to-head stats, and a Race to Turin view. The data updates automatically, and the dashboard can be installed as a PWA.</p>
             <div class="project-pills">
-              <span class="pill"><i class="fas fa-robot"></i> Auto-updated daily</span>
-              <span class="pill"><i class="fas fa-mobile-alt"></i> PWA installable</span>
-              <span class="pill"><i class="fas fa-language"></i> EN / IT</span>
+              <span class="pill"><i class="fas fa-robot"></i> Daily data updates</span>
+              <span class="pill"><i class="fas fa-mobile-alt"></i> Installable PWA</span>
+              <span class="pill"><i class="fas fa-language"></i> English / Italian</span>
               <span class="pill"><i class="fas fa-moon"></i> Dark mode</span>
             </div>
             <div class="project-links">
-              <a href="https://dimuzzo.github.io/sinner-tracker/" target="_blank" rel="noopener noreferrer">Live Dashboard</a>
-              <a href="https://github.com/dimuzzo/sinner-tracker" target="_blank" rel="noopener noreferrer">Source Code</a>
+              <a href="https://dimuzzo.github.io/sinner-tracker/" target="_blank" rel="noopener noreferrer">Open the dashboard</a>
+              <a href="https://github.com/dimuzzo/sinner-tracker" target="_blank" rel="noopener noreferrer">Explore the code</a>
             </div>
           </div>
+          <a class="project-media project-media-screenshot" href="https://dimuzzo.github.io/sinner-tracker/" target="_blank" rel="noopener noreferrer" aria-label="Open the Sinner Tracker dashboard">
+            <img src="assets/sinner-tracker-preview.png" alt="Screenshot of the Sinner Tracker showing the player dashboard and season overview" loading="lazy">
+          </a>
+        </div>
+
+        <div class="project project-with-media fade-in">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <h3>Spatial Benchmark</h3>
+            <div class="tech">
+              <span>DuckDB</span>
+              <span>PostGIS</span>
+              <span>GeoPandas</span>
+            </div>
+            <p>For my bachelor’s thesis, I compared geospatial database engines by measuring query runtime and memory use.</p>
+            <div class="project-links">
+              <a href="https://github.com/dimuzzo/testing-project/wiki/Tables" target="_blank" rel="noopener noreferrer">View the analysis</a>
+              <a href="assets/bsc_thesis.pdf" target="_blank" rel="noopener noreferrer">Read my thesis (Italian)</a>
+            </div>
+          </div>
+          <a class="project-media project-media-illustrated" href="https://github.com/dimuzzo/testing-project/wiki/Tables" target="_blank" rel="noopener noreferrer" aria-label="Open the spatial benchmark analysis">
+            <img src="assets/spatial-benchmark-preview.svg" alt="Hot-cache averages over 99 runs for the Milan top-10 building areas query: DuckDB 0.188 seconds, PostGIS 0.196 seconds, GeoPandas 0.869 seconds." loading="lazy">
+          </a>
         </div>
 
         <div class="project fade-in">
@@ -195,10 +140,10 @@
               <span>DOM</span>
               <span>CSS3</span>
             </div>
-            <p>Responsive, state-managed interactive quiz application built without frameworks to demonstrate core JavaScript proficiency.</p>
+            <p>A responsive quiz app built with vanilla JavaScript, with the interface and quiz flow managed directly in the browser.</p>
             <div class="project-links">
               <a href="https://dimuzzo.github.io/quiz-app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
-              <a href="https://github.com/dimuzzo/quiz-app" target="_blank" rel="noopener noreferrer">Source Code</i></a>
+              <a href="https://github.com/dimuzzo/quiz-app" target="_blank" rel="noopener noreferrer">Source Code</a>
             </div>
           </div>
         </div>
@@ -213,9 +158,9 @@
               <span>SQL</span>
               <span>UML</span>
             </div>
-            <p>Collection of academic projects covering Database Systems, Algorithms and Data Structures, Java Client-Server architecture, Operating Systems (UNIX), Software Application Development (design patterns, UML diagrams, sequence diagrams), and many others.</p>
+            <p>A selection of coursework in databases, algorithms, client-server software, operating systems and software design.</p>
             <div class="project-links">
-              <a href="https://github.com/dimuzzo?tab=repositories" target="_blank" rel="noopener noreferrer">View Repositories</i></a>
+              <a href="https://github.com/dimuzzo?tab=repositories" target="_blank" rel="noopener noreferrer">View Repositories</a>
             </div>
           </div>
         </div>
@@ -239,9 +184,69 @@
       </div>
     </section>
 
-    <section id="skills" class="fade-in">
+    <section id="experience" class="fade-in">
+      <div class="section-label">
+        <span>03</span>
+        <h2>Experience</h2>
+      </div>
+      <article class="experience-card fade-in">
+        <div class="experience-heading">
+          <div>
+            <h3>Technical Designer Intern</h3>
+            <p class="experience-company">Interactive Fully Electrical Vehicles (I-FEVS) <span>·</span> La Loggia, Italy</p>
+          </div>
+          <time datetime="2021-07" class="experience-date">July 2021</time>
+        </div>
+        <p class="experience-description">I worked on the electronic architecture of an e-bike prototype and programmed and tested a Portenta H7 board with MicroPython to validate its core functions.</p>
+      </article>
+    </section>
+
+    <section id="education" class="fade-in">
       <div class="section-label">
         <span>04</span>
+        <h2>Education</h2>
+      </div>
+      <div class="education-grid">
+        <div class="edu-card fade-in">
+          <div class="edu-header">
+            <div>
+              <div class="edu-degree">M.Sc. in Computer Engineering</div>
+              <div class="edu-sub">AI &amp; Data Analytics Engineering</div>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-year">2027</span>
+              <span class="edu-status">In progress</span>
+            </div>
+          </div>
+          <div class="edu-school">
+            <i class="fas fa-university"></i>
+            Politecnico di Torino
+          </div>
+          <div class="edu-focus">Relevant coursework: Advanced Machine Learning, Robot Learning, Big Data Processing &amp; Analytics, and Data Science &amp; Database Technology.</div>
+        </div>
+        <div class="edu-card fade-in">
+          <div class="edu-header">
+            <div>
+              <div class="edu-degree">B.Sc. in Computer Science</div>
+              <div class="edu-sub">Computer Science</div>
+            </div>
+            <div class="edu-meta">
+              <span class="edu-year">2025</span>
+              <span class="edu-status edu-status-done">Completed</span>
+            </div>
+          </div>
+          <div class="edu-school">
+            <i class="fas fa-university"></i>
+            Università degli Studi di Torino
+          </div>
+          <div class="edu-focus">Foundation: algorithms, data structures, databases and operating systems.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+      <div class="section-label">
+        <span>05</span>
         <h2>Skills</h2>
       </div>
       
@@ -330,10 +335,14 @@
 
     <section id="contact" class="fade-in">
       <div class="section-label">
-        <span>05</span>
+        <span>06</span>
         <h2>Connect</h2>
       </div>
       <div class="social-links">
+        <a href="mailto:ale03dex5@gmail.com" class="social-link social-link-email">
+          <i class="fas fa-envelope"></i>
+          <span>ale03dex5@gmail.com</span>
+        </a>
         <a href="https://github.com/dimuzzo" target="_blank" rel="noopener noreferrer" class="social-link">
           <i class="fab fa-github"></i>
           <span>GitHub</span>
