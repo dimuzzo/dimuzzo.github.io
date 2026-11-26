@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Alessandro Demo - 8-Bit Portfolio</title>
+  <meta name="description" content="About Alessandro Demo - Computer Science graduate and M.Sc. student at Politecnico di Torino.">
+  <meta property="og:title" content="About | Alessandro Demo - 8-Bit Portfolio">
+  <meta property="og:description" content="About Alessandro Demo — Computer Science graduate and M.Sc. student at Politecnico di Torino.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dimuzzo.github.io/">
+  <link rel="icon" type="image/png" href="assets/mylogo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-theme="fashion" data-page="about">
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="crt-scanlines" aria-hidden="true"></div>
+
+  <nav class="nav" aria-label="Main Navigation">
+    <div class="nav-container">
+      <a class="nav-brand" href="index.html" aria-label="Alessandro Demo, go to Home">
+        <span class="brand-corgi" aria-hidden="true"></span>
+        <span>AD<span class="accent">.</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page" class="active">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="hud-controls">
+        <button type="button" id="toggle-motion" class="hud-btn" title="Toggle background rotation" aria-pressed="true">
+          <i class="fas fa-sync-alt"></i> <span>SPIN: ON</span>
+        </button>
+        <button type="button" id="toggle-sfx" class="hud-btn" title="Toggle 8-bit sound effects" aria-pressed="false">
+          <i class="fas fa-volume-mute"></i> <span>SFX: OFF</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="stage-topbar">
+      <a href="index.html" class="pixel-btn pixel-btn-ghost"><i class="fas fa-arrow-left"></i> HOME / STAGE SELECT</a>
+      <div class="theme-pill"><span class="pixel-dot"></span> BG THEME: 8-BIT FASHION & STYLE</div>
+    </div>
+
+    <div class="section-label">
+      <span>STAGE 01</span>
+      <h1>A Bit About Me</h1>
+    </div>
+
+    <section class="about-layout">
+      <article class="pixel-box content-card">
+        <div class="card-header-bar">
+          <span>BIOGRAPHY.TXT</span>
+          <span><i class="fas fa-tshirt"></i> STYLE &amp; CODE</span>
+        </div>
+        <p class="about-text">
+          I studied Computer Science at Università degli Studi di Torino and now I’m working towards my master’s at Politecnico di Torino. I’m building my foundations in AI through Advanced Machine Learning and Robot Learning, while getting hands-on with data and databases.
+        </p>
+        <p class="about-text about-text-spaced">
+          My bachelor’s thesis was about comparing spatial database engines. I also built a dashboard to follow Jannik Sinner’s season, a personal project that gave me a reason to bring data, charts and web development together. Outside of code and datasets, I have a strong appreciation for clean menswear &amp; streetwear aesthetics, and of course, Pembroke Welsh Corgis.
+        </p>
+      </article>
+
+      <aside class="pixel-box profile-rpg-card">
+        <div class="card-header-bar">
+          <span>CHARACTER SHEET</span>
+          <span>8-BIT EDITION</span>
+        </div>
+        <ul class="rpg-list">
+          <li><span>NAME</span><strong>Alessandro Demo (dimuzzo)</strong></li>
+          <li><span>LOCATION</span><strong>Turin, Piedmont, Italy</strong></li>
+          <li><span>CURRENT QUEST</span><strong>M.Sc. AI &amp; Data Analytics @ PoliTo</strong></li>
+          <li><span>ALMA MATER</span><strong>B.Sc. Computer Science @ UniTo</strong></li>
+          <li><span>INTERESTS</span><strong>Data Systems, AI, Tennis, Fashion, Corgis</strong></li>
+          <li><span>LANGUAGES</span><strong>Italian (Native), English (B2)</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <nav class="stage-pagination" aria-label="Stage navigation">
+      <a href="index.html" class="pixel-btn pixel-btn-ghost"><i class="fas fa-caret-left"></i> HOME</a>
+      <a href="index.html" class="pixel-btn pixel-btn-secondary"><i class="fas fa-th-large"></i> STAGE MAP</a>
+      <a href="projects.html" class="pixel-btn pixel-btn-primary">PROJECTS <i class="fas fa-caret-right"></i></a>
+    </nav>
+  </main>
+
+  <div class="corgi-buddy" id="corgi-buddy" role="button" tabindex="0" aria-label="Interactive 8-bit Corgi companion">
+    <div class="corgi-speech" id="corgi-speech">Fresh 8-bit sneakers & hoodies spinning behind you!</div>
+    <div class="corgi-sprite-box" id="corgi-buddy-sprite" title="Click me! Woof!"></div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 Alessandro Demo aka dimuzzo</span>
+    </div>
+  </footer>
+</body>
+</html>

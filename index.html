@@ -1,362 +1,175 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alessandro Demo | AI & Data Engineering</title>
-  <meta name="description" content="Portfolio of Alessandro Demo — M.Sc. student at Politecnico di Torino specializing in AI & Data Analytics Engineering.">
-  <meta property="og:title" content="Alessandro Demo | AI & Data Engineering">
-  <meta property="og:description" content="Computer Science graduate and M.Sc. student exploring data systems, analytics and software engineering.">
+  <title>Alessandro Demo | 8-Bit Corgi Portfolio</title>
+  <meta name="description" content="Portfolio of Alessandro Demo - M.Sc. student at Politecnico di Torino specializing in AI & Data Analytics Engineering.">
+  <meta property="og:title" content="Alessandro Demo | 8-Bit Corgi Portfolio">
+  <meta property="og:description" content="Portfolio of Alessandro Demo - M.Sc. student at Politecnico di Torino specializing in AI & Data Analytics Engineering.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://dimuzzo.github.io/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Alessandro Demo | AI & Data Engineering">
-  <meta name="twitter:description" content="Computer Science graduate and M.Sc. student exploring data systems, analytics and software engineering.">
-  <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="assets/mylogo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/devicon.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
   <script defer src="script.js"></script>
 </head>
-<body>
+<body data-theme="corgi" data-page="home">
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="crt-scanlines" aria-hidden="true"></div>
 
-  <div class="noise"></div>
-  <div class="orb orb-1"></div>
-  <div class="orb orb-2"></div>
-
-  <nav class="nav">
+  <nav class="nav" aria-label="Main Navigation">
     <div class="nav-container">
-      <a class="nav-brand" href="#top" aria-label="Alessandro Demo, back to top">AD<span>.</span></a>
+      <a class="nav-brand" href="index.html" aria-label="Alessandro Demo, go to Home">
+        <span class="brand-corgi" aria-hidden="true"></span>
+        <span>AD<span class="accent">.</span></span>
+      </a>
       <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" aria-current="page" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="hud-controls">
+        <button type="button" id="toggle-motion" class="hud-btn" title="Toggle background rotation" aria-pressed="true">
+          <i class="fas fa-sync-alt"></i> <span>SPIN: ON</span>
+        </button>
+        <button type="button" id="toggle-sfx" class="hud-btn" title="Toggle 8-bit sound effects" aria-pressed="false">
+          <i class="fas fa-volume-mute"></i> <span>SFX: OFF</span>
+        </button>
       </div>
     </div>
   </nav>
 
-  <div class="container">
-    <header id="top">
-      <div class="header-eyebrow">
-        <span class="eyebrow-line"></span>
-        <span class="eyebrow-text">Studying in Turin · Building as I learn</span>
-      </div>
-      <h1 class="name">
-        <span class="name-first">Alessandro</span>
-        <span class="name-last">Demo</span>
-      </h1>
-      <p class="tagline">I like building things that make data easier to explore.</p>
-      <div class="header-actions">
-        <a href="#projects" class="primary-button">Explore my work <i class="fas fa-arrow-down"></i></a>
-        <a href="assets/cv_english.pdf" class="cv-button" target="_blank" rel="noopener noreferrer" download>
-          <span>Download my CV</span>
-          <i class="fas fa-arrow-down"></i>
-        </a>
+  <main class="container">
+    <header class="hero-card pixel-box">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="header-eyebrow">
+            <span class="pixel-dot"></span>
+            <span class="eyebrow-text">TURIN, ITALY · LVL 23 CS &amp; AI ENGINEER</span>
+          </div>
+          <h1 class="name">
+            <span class="name-first">Alessandro</span>
+            <span class="name-last">Demo</span>
+          </h1>
+          <p class="tagline">I like building things that make data easier to explore.</p>
+          <p class="hero-sub">
+            Welcome to my 8-bit portfolio! Choose a world below to explore my background, projects, experience, education, tech skills, or ways to connect, each with its own pixel-art theme.
+          </p>
+          <div class="header-actions">
+            <a href="projects.html" class="pixel-btn pixel-btn-primary">
+              <span>START: PROJECTS</span>
+              <i class="fas fa-play"></i>
+            </a>
+            <a href="assets/cv_english.pdf" class="pixel-btn pixel-btn-secondary" target="_blank" rel="noopener noreferrer" download>
+              <span>DOWNLOAD CV (PDF)</span>
+              <i class="fas fa-download"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-mascot-panel">
+          <div class="mascot-frame">
+            <div class="mascot-badge">PLAYER 1 · CORGI FAN</div>
+            <div id="hero-corgi-stage" class="hero-corgi-stage" aria-label="Animated 8-bit Pembroke Corgi"></div>
+            <div class="mascot-stats">
+              <div class="stat-row"><span>CLASS</span><strong>AI &amp; DATA ENG</strong></div>
+              <div class="stat-row"><span>GUILD</span><strong>POLITO / UNITO</strong></div>
+              <div class="stat-row"><span>COMPANION</span><strong>8-BIT CORGI</strong></div>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
 
-    <section id="about" class="fade-in">
+    <section class="stage-select-section" aria-labelledby="stage-select-title">
       <div class="section-label">
-        <span>01</span>
-        <h2>A bit about me</h2>
-      </div>
-      <p class="about-text">
-        I studied Computer Science at the University of Turin and now I’m working towards my master’s at Politecnico di Torino. I’m building my foundations in AI through Advanced Machine Learning and Robot Learning, while getting hands-on with data and databases. My bachelor’s thesis was about comparing spatial database engines. I also built a dashboard to follow Jannik Sinner’s season, a personal project that gave me a reason to bring data, charts and web development together.
-      </p>
-    </section>
-
-    <section id="projects" class="fade-in">
-      <div class="section-label">
-        <span>02</span>
-        <h2>Projects</h2>
-      </div>      
-      <div class="projects-grid">
-        <div class="project project-featured project-with-media fade-in">
-          <div class="project-number">01</div>
-          <div class="project-content">
-            <div class="project-header-row">
-              <h3>Sinner Tracker</h3>
-              <span class="featured-badge">Personal project</span>
-            </div>
-            <div class="tech">
-              <span>Python</span>
-              <span>Chart.js</span>
-              <span>GitHub Actions</span>
-              <span>PWA</span>
-              <span>RapidAPI</span>
-            </div>
-            <p class="project-story">I wanted a better way to follow Jannik Sinner’s season, so I built a dashboard for it. It brings match and ranking data together with interactive charts, head-to-head stats, and a Race to Turin view. The data updates automatically, and the dashboard can be installed as a PWA.</p>
-            <div class="project-pills">
-              <span class="pill"><i class="fas fa-robot"></i> Daily data updates</span>
-              <span class="pill"><i class="fas fa-mobile-alt"></i> Installable PWA</span>
-              <span class="pill"><i class="fas fa-language"></i> English / Italian</span>
-              <span class="pill"><i class="fas fa-moon"></i> Dark mode</span>
-            </div>
-            <div class="project-links">
-              <a href="https://dimuzzo.github.io/sinner-tracker/" target="_blank" rel="noopener noreferrer">Open the dashboard</a>
-              <a href="https://github.com/dimuzzo/sinner-tracker" target="_blank" rel="noopener noreferrer">Explore the code</a>
-            </div>
-          </div>
-          <a class="project-media project-media-screenshot" href="https://dimuzzo.github.io/sinner-tracker/" target="_blank" rel="noopener noreferrer" aria-label="Open the Sinner Tracker dashboard">
-            <img src="assets/sinner-tracker-preview.png" alt="Screenshot of the Sinner Tracker showing the player dashboard and season overview" loading="lazy">
-          </a>
-        </div>
-
-        <div class="project project-with-media fade-in">
-          <div class="project-number">02</div>
-          <div class="project-content">
-            <h3>Spatial Benchmark</h3>
-            <div class="tech">
-              <span>DuckDB</span>
-              <span>PostGIS</span>
-              <span>GeoPandas</span>
-            </div>
-            <p>For my bachelor’s thesis, I compared geospatial database engines by measuring query runtime and memory use.</p>
-            <div class="project-links">
-              <a href="https://github.com/dimuzzo/testing-project/wiki/Tables" target="_blank" rel="noopener noreferrer">View the analysis</a>
-              <a href="assets/bsc_thesis.pdf" target="_blank" rel="noopener noreferrer">Read my thesis (Italian)</a>
-            </div>
-          </div>
-          <a class="project-media project-media-illustrated" href="https://github.com/dimuzzo/testing-project/wiki/Tables" target="_blank" rel="noopener noreferrer" aria-label="Open the spatial benchmark analysis">
-            <img src="assets/spatial-benchmark-preview.svg" alt="Hot-cache averages over 99 runs for the Milan top-10 building areas query: DuckDB 0.188 seconds, PostGIS 0.196 seconds, GeoPandas 0.869 seconds." loading="lazy">
-          </a>
-        </div>
-
-        <div class="project fade-in">
-          <div class="project-number">03</div>
-          <div class="project-content">
-            <h3>Quiz App Engine</h3>
-            <div class="tech">
-              <span>Vanilla JavaScript</span>
-              <span>DOM</span>
-              <span>CSS3</span>
-            </div>
-            <p>A responsive quiz app built with vanilla JavaScript, with the interface and quiz flow managed directly in the browser.</p>
-            <div class="project-links">
-              <a href="https://dimuzzo.github.io/quiz-app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
-              <a href="https://github.com/dimuzzo/quiz-app" target="_blank" rel="noopener noreferrer">Source Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="project fade-in">
-          <div class="project-number">04</div>
-          <div class="project-content">
-            <h3>University Projects</h3>
-            <div class="tech">
-              <span>Java</span>
-              <span>C</span>
-              <span>SQL</span>
-              <span>UML</span>
-            </div>
-            <p>A selection of coursework in databases, algorithms, client-server software, operating systems and software design.</p>
-            <div class="project-links">
-              <a href="https://github.com/dimuzzo?tab=repositories" target="_blank" rel="noopener noreferrer">View Repositories</a>
-            </div>
-          </div>
-        </div>
+        <span>SELECT WORLD</span>
+        <h2 id="stage-select-title">Choose Your Destination</h2>
       </div>
 
-      <div class="minor-projects fade-in">
-        <h3>Other Projects</h3>
-        <div class="minor-projects-grid">
-          
-          <a href="https://dimuzzo.github.io/qr-code-generator/" target="_blank" rel="noopener noreferrer" class="minor-project-link">
-            <i class="fas fa-qrcode"></i>
-            <span class="minor-name">QR Code Generator</span>
-          </a>
-
-          <a href="https://github.com/dimuzzo/ai-terminal" target="_blank" rel="noopener noreferrer" class="minor-project-link">
-            <i class="fa-solid fa-terminal"></i>
-            <span class="minor-name">AI Terminal</span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="experience" class="fade-in">
-      <div class="section-label">
-        <span>03</span>
-        <h2>Experience</h2>
-      </div>
-      <article class="experience-card fade-in">
-        <div class="experience-heading">
-          <div>
-            <h3>Technical Designer Intern</h3>
-            <p class="experience-company">Interactive Fully Electrical Vehicles (I-FEVS) <span>·</span> La Loggia, Italy</p>
+      <div class="stage-grid">
+        <a href="about.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">01</span>
+            <span class="stage-theme-tag"><i class="fas fa-tshirt"></i> FASHION 8-BIT</span>
           </div>
-          <time datetime="2021-07" class="experience-date">July 2021</time>
-        </div>
-        <p class="experience-description">I worked on the electronic architecture of an e-bike prototype and programmed and tested a Portenta H7 board with MicroPython to validate its core functions.</p>
-      </article>
-    </section>
-
-    <section id="education" class="fade-in">
-      <div class="section-label">
-        <span>04</span>
-        <h2>Education</h2>
-      </div>
-      <div class="education-grid">
-        <div class="edu-card fade-in">
-          <div class="edu-header">
-            <div>
-              <div class="edu-degree">M.Sc. in Computer Engineering</div>
-              <div class="edu-sub">AI &amp; Data Analytics Engineering</div>
-            </div>
-            <div class="edu-meta">
-              <span class="edu-year">2027</span>
-              <span class="edu-status">In progress</span>
-            </div>
-          </div>
-          <div class="edu-school">
-            <i class="fas fa-university"></i>
-            Politecnico di Torino
-          </div>
-          <div class="edu-focus">Relevant coursework: Advanced Machine Learning, Robot Learning, Big Data Processing &amp; Analytics, and Data Science &amp; Database Technology.</div>
-        </div>
-        <div class="edu-card fade-in">
-          <div class="edu-header">
-            <div>
-              <div class="edu-degree">B.Sc. in Computer Science</div>
-              <div class="edu-sub">Computer Science</div>
-            </div>
-            <div class="edu-meta">
-              <span class="edu-year">2025</span>
-              <span class="edu-status edu-status-done">Completed</span>
-            </div>
-          </div>
-          <div class="edu-school">
-            <i class="fas fa-university"></i>
-            Università degli Studi di Torino
-          </div>
-          <div class="edu-focus">Foundation: algorithms, data structures, databases and operating systems.</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="fade-in">
-      <div class="section-label">
-        <span>05</span>
-        <h2>Skills</h2>
-      </div>
-      
-      <div class="skills-container">
-        <div class="skill-group fade-in">
-          <div class="skill-title">Core Stack</div>
-          <div class="skill-items">
-            <span class="skill-item">
-              <i class="devicon-java-plain"></i>
-              Java
-            </span>
-            <span class="skill-item">
-              <i class="devicon-python-plain"></i>
-              Python
-            </span>
-            <span class="skill-item">
-              <i class="devicon-azuresqldatabase-plain"></i>
-              SQL
-            </span>
-          </div>
-        </div>
-
-        <div class="skill-group fade-in">
-          <div class="skill-title">Data Science</div>
-          <div class="skill-items">
-            <span class="skill-item">
-              <i class="devicon-jupyter-plain"></i>
-              Jupyter
-            </span>
-            <span class="skill-item">
-              <i class="devicon-pandas-plain"></i>
-              Pandas
-            </span>
-            <span class="skill-item">
-              <i class="devicon-numpy-plain"></i>
-              NumPy
-            </span>
-            <span class="skill-item">
-              <i class="devicon-r-plain"></i>
-              R
-            </span>
-          </div>
-        </div>
-
-        <div class="skill-group fade-in">
-          <div class="skill-title">Hardware & Systems</div>
-          <div class="skill-items">
-            <span class="skill-item">
-              <i class="devicon-arduino-plain"></i>
-              Arduino
-            </span>
-            <span class="skill-item">
-              <i class="devicon-c-plain"></i>
-              C
-            </span>
-            <span class="skill-item">
-              <i class="devicon-unix-original"></i>
-              Unix
-            </span>
-            <span class="skill-item">
-              <i class="devicon-cmake-plain"></i>
-              Makefile
-            </span>
-          </div>
-        </div>
-
-        <div class="skill-group fade-in">
-          <div class="skill-title">Infrastructure</div>
-          <div class="skill-items">
-            <span class="skill-item">
-              <i class="devicon-postgresql-plain"></i>
-              PostgreSQL/PostGIS
-            </span>
-            <span class="skill-item">
-              <i class="devicon-duckdb-plain"></i>
-              DuckDB
-            </span>
-            <span class="skill-item">
-              <i class="devicon-git-plain"></i>
-              Git
-            </span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="fade-in">
-      <div class="section-label">
-        <span>06</span>
-        <h2>Connect</h2>
-      </div>
-      <div class="social-links">
-        <a href="mailto:ale03dex5@gmail.com" class="social-link social-link-email">
-          <i class="fas fa-envelope"></i>
-          <span>Mail</span>
+          <h3>About Me</h3>
+          <p>My story from Computer Science at UniTo to AI &amp; Data Analytics at Politecnico di Torino, plus my passion for style.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://github.com/dimuzzo" target="_blank" rel="noopener noreferrer" class="social-link">
-          <i class="fab fa-github"></i>
-          <span>GitHub</span>
+
+        <a href="projects.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">02</span>
+            <span class="stage-theme-tag"><i class="fas fa-desktop"></i> CS &amp; DATA 8-BIT</span>
+          </div>
+          <h3>Projects</h3>
+          <p>Sinner Tracker PWA, Spatial Database Benchmark (DuckDB, PostGIS, GeoPandas), Quiz App Engine, and university builds.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://www.linkedin.com/in/alessandro-demo-b844a8301" target="_blank" rel="noopener noreferrer" class="social-link">
-          <i class="fab fa-linkedin"></i>
-          <span>LinkedIn</span>
+
+        <a href="experience.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">03</span>
+            <span class="stage-theme-tag"><i class="fas fa-briefcase"></i> WORK &amp; HW 8-BIT</span>
+          </div>
+          <h3>Experience</h3>
+          <p>Technical Designer Internship at I-FEVS working on e-bike electronic architecture and Portenta H7 MicroPython testing.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
         </a>
-        <a href="https://t.me/dimuzzo" target="_blank" rel="noopener noreferrer" class="social-link">
-          <i class="fab fa-telegram"></i>
-          <span>Telegram</span>
+
+        <a href="education.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">04</span>
+            <span class="stage-theme-tag"><i class="fas fa-graduation-cap"></i> UNI &amp; SCHOOL 8-BIT</span>
+          </div>
+          <h3>Education</h3>
+          <p>M.Sc. in Computer Engineering (AI &amp; Data Analytics) at PoliTo and B.Sc. in Computer Science at Università di Torino.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="skills.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">05</span>
+            <span class="stage-theme-tag"><i class="fas fa-code"></i> CODING 8-BIT</span>
+          </div>
+          <h3>Skills</h3>
+          <p>Core languages (Python, Java, C, SQL), Data Science stack, Hardware &amp; Unix systems, and spatial databases.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
+        </a>
+
+        <a href="contact.html" class="stage-card pixel-box">
+          <div class="stage-card-top">
+            <span class="stage-num">06</span>
+            <span class="stage-theme-tag"><i class="fas fa-paper-plane"></i> LINKS 8-BIT</span>
+          </div>
+          <h3>Contact</h3>
+          <p>Reach out via Email, GitHub, LinkedIn, or Telegram to talk data engineering, AI, or Corgis.</p>
+          <span class="stage-enter">ENTER STAGE <i class="fas fa-arrow-right"></i></span>
         </a>
       </div>
     </section>
+  </main>
 
-    <footer>
-      © 2026 Alessandro Demo aka dimuzzo.
-    </footer>
+  <div class="corgi-buddy" id="corgi-buddy" role="button" tabindex="0" aria-label="Interactive 8-bit Corgi companion">
+    <div class="corgi-speech" id="corgi-speech">Woof! Pick any stage card to warp there!</div>
+    <div class="corgi-sprite-box" id="corgi-buddy-sprite" title="Click me! Woof!"></div>
   </div>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 Alessandro Demo aka dimuzzo</span>
+    </div>
+  </footer>
 </body>
 </html>
