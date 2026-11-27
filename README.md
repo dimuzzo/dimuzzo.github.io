@@ -1,4 +1,4 @@
-# Alessandro Demo (dimuzzo) - 8-Bit Corgi Portfolio
+# Alessandro Demo (dimuzzo) - 8-Bit Portfolio
 
 Multi-page 8-bit retro portfolio website built with clean semantic **HTML5**, modular **CSS3**, and vanilla **JavaScript (ES6+)**, zero external frameworks required.
 
@@ -24,7 +24,12 @@ portfolio/
     └── spatial-benchmark-preview.svg
 ```
 
-## How to Deploy on GitHub Pages
+---
 
-1. Extract the files into the root of your `dimuzzo.github.io` repository, keeping your existing `assets/` directory intact.
-2. Commit and push to `main`.
+## License
+
+This portfolio is open source. Feel free to fork, study the code, and customize it for your own use.
+
+---
+
+Built with ❤️
