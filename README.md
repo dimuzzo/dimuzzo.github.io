@@ -1,27 +1,33 @@
-# Alessandro Demo (dimuzzo) - 8-Bit Portfolio
+# Alessandro Demo (dimuzzo)
 
-Multi-page 8-bit retro portfolio website built with clean semantic **HTML5**, modular **CSS3**, and vanilla **JavaScript (ES6+)**, zero external frameworks required.
+Minimalist, multi-page personal portfolio built with semantic **HTML5**, modular **CSS3**, and vanilla **JavaScript (ES6+)**. Zero external frameworks required.
+
+## Features
+
+- **Lightweight Fluid Background**: offscreen low-resolution canvas simulation upscaled smoothly for subtle organic motion with minimal CPU/GPU usage.
+- **Light & Night Modes**: instant monochrome theme switching saved via `localStorage`.
+- **Circle Wipe Page Transitions**: circular `clip-path` close/open animations between pages, with automatic fallback for `prefers-reduced-motion`.
+- **Responsive Navigation**: sticky top bar on desktop and a collapsible side drawer on mobile devices to save vertical screen space.
+- **High-Contrast Typography**: single-font system (`Inter`) paired exclusively with the 8-bit pixel logo (`assets/mylogo.png`).
 
 ## Folder Structure
 
 ```text
 portfolio/
-├── index.html          # Home & 8-Bit Stage Select (Spinning 8-bit Corgis background)
-├── about.html          # Stage 01: About Me (Spinning 8-bit Fashion & Streetwear background)
-├── projects.html       # Stage 02: Projects (Spinning 8-bit Computer Science background)
-├── experience.html     # Stage 03: Experience (Spinning 8-bit Work & Hardware background)
-├── education.html      # Stage 04: Education (Spinning 8-bit University & School background)
-├── skills.html         # Stage 05: Skills (Spinning 8-bit Programming background)
-├── contact.html        # Stage 06: Contact (Spinning 8-bit Social & Links background)
-├── style.css           # Shared 8-bit design system, pixel borders, responsive layouts
-├── script.js           # Pixel-art sprite baker, rotating canvas engine, Web Audio SFX & Corgi buddy
+├── index.html          # Home & Introduction
+├── about.html          # Background & Overview
+├── projects.html       # Selected Work & Software Projects
+├── experience.html     # Work Experience & Internships
+├── education.html      # Academic Background
+├── skills.html         # Technologies & Technical Stack
+├── contact.html        # Contact Channels & One-Click Email Copy
+├── style.css           # Minimalist design tokens, Light/Night themes, circle transitions & mobile drawer
+├── script.js           # Fluid canvas engine, theme switcher, circle navigation & drawer controls
 ├── README.md           # Documentation
-└── assets/             # Keep your existing assets folder here!
-    ├── mylogo.png
-    ├── cv_english.pdf
-    ├── bsc_thesis.pdf
-    ├── sinner-tracker-preview.png
-    └── spatial-benchmark-preview.svg
+└── assets/
+    ├── mylogo.png      # 8-bit pixel-art logo & favicon
+    ├── cv_english.pdf  # Curriculum Vitae (PDF)
+    └── bsc_thesis.pdf  # Bachelor's Thesis (PDF)
 ```
 
 ---
